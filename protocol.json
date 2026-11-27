@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "name": "industry-allocation-v1",
+  "source_start": "2000-01-01",
+  "source_end": "2025-12-31",
+  "development_start": "2014-01-06",
+  "development_end": "2018-12-31",
+  "holdout_start": "2019-01-07",
+  "holdout_end": "2025-12-31",
+  "decision_lag": 2,
+  "rebalance_every": 5,
+  "refit": "monthly",
+  "training_windows": [252, 504, 1008],
+  "ridge_alphas": [0.1, 1.0, 10.0],
+  "top_k": 3,
+  "annualization": 252,
+  "primary_cost_bps": 5.0,
+  "sensitivity_cost_bps": [1.0, 5.0, 10.0],
+  "bootstrap_draws": 499,
+  "bootstrap_block": 20,
+  "seed": 42
+}
