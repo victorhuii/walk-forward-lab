@@ -1,5 +1,9 @@
 # Walk-Forward Lab
 
+<!-- project-navigation:start -->
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+<!-- project-navigation:end -->
+
 A small research system for testing an industry allocation model without silently tuning on the final evaluation period. It emphasizes causal features, reproducible selection, trading-cost accounting, and uncertainty rather than a dashboard.
 
 The protocol was committed before evaluating the model on the downloaded historical dataset. A local experiment ledger discloses overlapping test attempts; hashes connect the selected model to its development report, source data, protocol, and implementation. These are audit aids, not tamper-proof controls.
