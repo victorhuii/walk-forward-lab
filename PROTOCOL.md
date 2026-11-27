@@ -10,7 +10,7 @@ Use the Kenneth French Data Library's **value-weighted 10 Industry Portfolios da
 
 Features observed after close d first affect the return ending at d+2. Orders are assumed executed at close d+1, giving one complete observation interval of lead time. Labels for a training feature row i end at i+2 and must be known by the decision date. Monthly refits use only completed past labels and training-window standardization.
 
-Rebalance every five observed trading dates, to a fully invested long-only allocation. Market returns first drift existing weights; close-time rebalancing then funds one-way proportional costs from the portfolio. The target is defined on post-cost equity; solve the cost/target fixed point. Initial entry cost is included. Compare strategies under identical timing and cost conventions. No leverage, shorting, borrowing or live execution.
+Rebalance every five observed trading dates, to a fully invested long-only allocation. Market returns first drift existing weights; close-time rebalancing then funds one-way proportional costs from the portfolio. The target is defined on post-cost equity; solve the cost/target fixed point. Initial entry cost is included. Terminal holdings are marked at the final close, with no liquidation cost charged; this is an ongoing-allocation convention, not a realized cash-out claim. Compare strategies under identical timing and cost conventions. No leverage, shorting, borrowing or live execution.
 
 ## Models and selection
 
