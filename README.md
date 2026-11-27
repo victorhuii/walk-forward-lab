@@ -35,6 +35,12 @@ The ledger charges one-way costs on traded dollars after accounting for portfoli
 
 See [frozen protocol](PROTOCOL.md), [scope](PROJECT_SCOPE.md), and [portfolio notes](docs/PORTFOLIO.md). Full daily source archives and local audit artifacts stay under ignored `runtime/`.
 
+## Measured historical result
+
+At 5 bps cost, the selected ridge model returned 16.47% annualized versus equal weight’s 15.26%, but had lower excess Sharpe and much higher turnover. The paired-bootstrap interval for its arithmetic mean advantage includes zero; at 10 bps cost it underperformed. No reliable trading edge is established. [Full results and limitations](docs/RESULTS.md).
+
+![Historical NAV and cost sensitivity](docs/assets/evaluation.png)
+
 ## Data and limits
 
 Data comes from the [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html): value-weighted [ten industry portfolios](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_10_ind_port.html) and daily risk-free rates. The provider rebuilds historical data and can revise it. This is current-vintage research data, with no point-in-time constituents, and the industry baskets are not directly investable instruments. Copyright remains with the data provider; downloads are not redistributed here.

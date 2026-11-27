@@ -1,0 +1,1339 @@
+{
+  "development": {
+    "schema_version": 1,
+    "stage": "development",
+    "created_at": "2026-11-27T14:44:17.498668+00:00",
+    "environment": {
+      "python": "3.14.2",
+      "numpy": "2.5.5",
+      "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+      "architecture": "arm64"
+    },
+    "identity": {
+      "protocol_sha256": "b50ed9ac49386d1f613e7b54bbd3c3a56f48eefbc397d32ff9a5dfb7239a4e88",
+      "data_sha256": "32b03de0634170e12c049086b4e6e47d3ae703a348ec6e5e44431ebaafd405ec",
+      "code_sha256": "77f58970363726a3e7d21bd2995c8d214b6867819545b7949e9ff9c9197b0dfd",
+      "source_kind": "kenneth_french_current_vintage"
+    },
+    "protocol": {
+      "version": 1,
+      "name": "industry-allocation-v1",
+      "source_start": "2000-01-01",
+      "source_end": "2025-12-31",
+      "development_start": "2014-01-06",
+      "development_end": "2018-12-31",
+      "holdout_start": "2019-01-07",
+      "holdout_end": "2025-12-31",
+      "decision_lag": 2,
+      "rebalance_every": 5,
+      "refit": "monthly",
+      "training_windows": [
+        252,
+        504,
+        1008
+      ],
+      "ridge_alphas": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "top_k": 3,
+      "annualization": 252,
+      "primary_cost_bps": 5.0,
+      "sensitivity_cost_bps": [
+        1.0,
+        5.0,
+        10.0
+      ],
+      "bootstrap_draws": 499,
+      "bootstrap_block": 20,
+      "seed": 42
+    },
+    "provenance": {
+      "source": "kenneth_french_current_vintage",
+      "sources": {
+        "industries": {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/10_Industry_Portfolios_daily_CSV.zip",
+          "retrieved_at": "2026-11-27T14:32:56.013962+00:00",
+          "archive_sha256": "4c79bad80b6f4eee9d08e649ce223d1c51aadd65043b65baca50b54981d38d25",
+          "archive_bytes": 934949,
+          "member": "10_Industry_Portfolios_Daily.csv",
+          "member_sha256": "01cfe3d5e54f6ddfcc3dc84fb793f10f6b0218fe59f780969f4dca84e72e823e"
+        },
+        "factors": {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+          "retrieved_at": "2026-11-27T14:32:56.574482+00:00",
+          "archive_sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+          "archive_bytes": 178326,
+          "member": "F-F_Research_Data_Factors_daily.csv",
+          "member_sha256": "3f7910502dd6f188748210e5145d95642de1d8cff56c2cf0fa85985299610ff0"
+        }
+      },
+      "attribution": "Copyright Eugene F. Fama and Kenneth R. French. Raw data not redistributed.",
+      "revision_warning": "Provider reconstructs historical portfolios; this is not a point-in-time vintage archive."
+    },
+    "observation_count": 6539,
+    "development_dates": [
+      "2014-01-06",
+      "2018-12-31"
+    ],
+    "benchmark": {
+      "observations": 1256,
+      "start": "2014-01-06",
+      "end": "2018-12-31",
+      "total_return": 0.3786877616085573,
+      "annualized_geometric_return": 0.06655195444771368,
+      "annualized_excess_mean": 0.06756626033533601,
+      "annualized_excess_volatility": 0.12770440840034938,
+      "sharpe": 0.5290832257216828,
+      "max_drawdown": 0.184688759827481,
+      "annualized_one_way_turnover": 0.6900615024731442,
+      "total_cost_initial_nav": 0.00202304526929493,
+      "entry_cost": 0.0004997501249375313,
+      "prediction_rmse": null,
+      "forecast_cells": 0
+    },
+    "trials": [
+      {
+        "index": 0,
+        "parameters": {
+          "window": 252,
+          "alpha": 0.1
+        },
+        "mean_daily_difference": -5.871681161624861e-05,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.2637593697187528,
+          "annualized_geometric_return": 0.048087718857850154,
+          "annualized_excess_mean": 0.05276962380804135,
+          "annualized_excess_volatility": 0.14715085335999065,
+          "sharpe": 0.35860902334657524,
+          "max_drawdown": 0.19755427500675327,
+          "annualized_one_way_turnover": 38.393606810975214,
+          "total_cost_initial_nav": 0.11013855067976105,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010234498593399794,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 1,
+        "parameters": {
+          "window": 252,
+          "alpha": 1.0
+        },
+        "mean_daily_difference": -5.871681161624861e-05,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.2637593697187528,
+          "annualized_geometric_return": 0.048087718857850154,
+          "annualized_excess_mean": 0.05276962380804135,
+          "annualized_excess_volatility": 0.14715085335999065,
+          "sharpe": 0.35860902334657524,
+          "max_drawdown": 0.19755427500675327,
+          "annualized_one_way_turnover": 38.393606810975214,
+          "total_cost_initial_nav": 0.11013855067976105,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010234268133685593,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 2,
+        "parameters": {
+          "window": 252,
+          "alpha": 10.0
+        },
+        "mean_daily_difference": -6.449278782348121e-05,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.2546265279082962,
+          "annualized_geometric_return": 0.046563637564784606,
+          "annualized_excess_mean": 0.05131407780381873,
+          "annualized_excess_volatility": 0.1471501394326181,
+          "sharpe": 0.348719192531354,
+          "max_drawdown": 0.19755427500675382,
+          "annualized_one_way_turnover": 38.6641682434668,
+          "total_cost_initial_nav": 0.11025731975301784,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010232024016852298,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 3,
+        "parameters": {
+          "window": 504,
+          "alpha": 0.1
+        },
+        "mean_daily_difference": -0.00015111903916769173,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.1279221176408183,
+          "annualized_geometric_return": 0.024446118688373944,
+          "annualized_excess_mean": 0.02948426246507769,
+          "annualized_excess_volatility": 0.14392792766232332,
+          "sharpe": 0.2048543527580848,
+          "max_drawdown": 0.22192585777342566,
+          "annualized_one_way_turnover": 43.639927842503916,
+          "total_cost_initial_nav": 0.11895835457644167,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010185856299079863,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 4,
+        "parameters": {
+          "window": 504,
+          "alpha": 1.0
+        },
+        "mean_daily_difference": -0.00015111903916769173,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.1279221176408183,
+          "annualized_geometric_return": 0.024446118688373944,
+          "annualized_excess_mean": 0.02948426246507769,
+          "annualized_excess_volatility": 0.14392792766232332,
+          "sharpe": 0.2048543527580848,
+          "max_drawdown": 0.22192585777342566,
+          "annualized_one_way_turnover": 43.639927842503916,
+          "total_cost_initial_nav": 0.11895835457644167,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010185826943561403,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 5,
+        "parameters": {
+          "window": 504,
+          "alpha": 10.0
+        },
+        "mean_daily_difference": -0.00015111903916769173,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.1279221176408183,
+          "annualized_geometric_return": 0.024446118688373944,
+          "annualized_excess_mean": 0.02948426246507769,
+          "annualized_excess_volatility": 0.14392792766232332,
+          "sharpe": 0.2048543527580848,
+          "max_drawdown": 0.22192585777342566,
+          "annualized_one_way_turnover": 43.639927842503916,
+          "total_cost_initial_nav": 0.11895835457644167,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010185535979243961,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 6,
+        "parameters": {
+          "window": 1008,
+          "alpha": 0.1
+        },
+        "mean_daily_difference": -6.859742584341329e-05,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.2513097567990408,
+          "annualized_geometric_return": 0.04600794198188154,
+          "annualized_excess_mean": 0.050279709022795854,
+          "annualized_excess_volatility": 0.14366072921776826,
+          "sharpe": 0.3499892371183729,
+          "max_drawdown": 0.18145046798453546,
+          "annualized_one_way_turnover": 55.49650180083641,
+          "total_cost_initial_nav": 0.15092619462587492,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.01018330076739989,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 7,
+        "parameters": {
+          "window": 1008,
+          "alpha": 1.0
+        },
+        "mean_daily_difference": -6.859742584341329e-05,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.2513097567990408,
+          "annualized_geometric_return": 0.04600794198188154,
+          "annualized_excess_mean": 0.050279709022795854,
+          "annualized_excess_volatility": 0.14366072921776826,
+          "sharpe": 0.3499892371183729,
+          "max_drawdown": 0.18145046798453546,
+          "annualized_one_way_turnover": 55.49650180083641,
+          "total_cost_initial_nav": 0.15092619462587492,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010183290951721444,
+          "forecast_cells": 2520
+        }
+      },
+      {
+        "index": 8,
+        "parameters": {
+          "window": 1008,
+          "alpha": 10.0
+        },
+        "mean_daily_difference": -6.859742584341329e-05,
+        "metrics": {
+          "observations": 1256,
+          "start": "2014-01-06",
+          "end": "2018-12-31",
+          "total_return": 0.2513097567990408,
+          "annualized_geometric_return": 0.04600794198188154,
+          "annualized_excess_mean": 0.050279709022795854,
+          "annualized_excess_volatility": 0.14366072921776826,
+          "sharpe": 0.3499892371183729,
+          "max_drawdown": 0.18145046798453546,
+          "annualized_one_way_turnover": 55.49650180083641,
+          "total_cost_initial_nav": 0.15092619462587492,
+          "entry_cost": 0.0004997501249375312,
+          "prediction_rmse": 0.010183193069618164,
+          "forecast_cells": 2520
+        }
+      }
+    ],
+    "selected_index": 0,
+    "selection_rule": "maximum mean daily primary-cost net-return difference from equal weight; first candidate breaks ties",
+    "joint_diagnostic": {
+      "method": "centered stationary-bootstrap maximum-mean diagnostic",
+      "candidates": 9,
+      "observations": 1256,
+      "observed_statistic": 0.0,
+      "p_value": 1.0,
+      "draws": 499,
+      "expected_block": 20,
+      "seed": 42,
+      "scope": "Only the predeclared candidate family and benchmark; inspired by White (2000), not a claim of full formal implementation or universal data-snooping correction.",
+      "assumption": "Common-date resampling preserves cross-candidate dependence. Weak stationarity and model-estimation conditions may fail; prospective performance remains unknown."
+    },
+    "limitations": [
+      "Selection is confined to the predeclared grid; no global search correction is claimed.",
+      "Current-vintage revised research portfolios are not point-in-time constituent data or directly investable instruments.",
+      "Terminal holdings are marked to the final close; no liquidation cost is charged."
+    ]
+  },
+  "holdout": {
+    "schema_version": 1,
+    "stage": "holdout",
+    "created_at": "2026-11-27T14:44:21.482717+00:00",
+    "environment": {
+      "python": "3.14.2",
+      "numpy": "2.5.5",
+      "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+      "architecture": "arm64"
+    },
+    "run_id": "2d541299-28a8-461b-91f1-6d5500273043",
+    "prior_local_overlapping_holdout_attempts": 0,
+    "historical_test": true,
+    "identity": {
+      "protocol_sha256": "b50ed9ac49386d1f613e7b54bbd3c3a56f48eefbc397d32ff9a5dfb7239a4e88",
+      "data_sha256": "32b03de0634170e12c049086b4e6e47d3ae703a348ec6e5e44431ebaafd405ec",
+      "code_sha256": "77f58970363726a3e7d21bd2995c8d214b6867819545b7949e9ff9c9197b0dfd",
+      "source_kind": "kenneth_french_current_vintage"
+    },
+    "selection_seal_sha256": "8aab8229485839cb8a9254179f9939cbaa86d7bb622599b9af3563f29d4cab1d",
+    "selected_parameters": {
+      "window": 252,
+      "alpha": 0.1
+    },
+    "protocol": {
+      "version": 1,
+      "name": "industry-allocation-v1",
+      "source_start": "2000-01-01",
+      "source_end": "2025-12-31",
+      "development_start": "2014-01-06",
+      "development_end": "2018-12-31",
+      "holdout_start": "2019-01-07",
+      "holdout_end": "2025-12-31",
+      "decision_lag": 2,
+      "rebalance_every": 5,
+      "refit": "monthly",
+      "training_windows": [
+        252,
+        504,
+        1008
+      ],
+      "ridge_alphas": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "top_k": 3,
+      "annualization": 252,
+      "primary_cost_bps": 5.0,
+      "sensitivity_cost_bps": [
+        1.0,
+        5.0,
+        10.0
+      ],
+      "bootstrap_draws": 499,
+      "bootstrap_block": 20,
+      "seed": 42
+    },
+    "provenance": {
+      "source": "kenneth_french_current_vintage",
+      "sources": {
+        "industries": {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/10_Industry_Portfolios_daily_CSV.zip",
+          "retrieved_at": "2026-11-27T14:32:56.013962+00:00",
+          "archive_sha256": "4c79bad80b6f4eee9d08e649ce223d1c51aadd65043b65baca50b54981d38d25",
+          "archive_bytes": 934949,
+          "member": "10_Industry_Portfolios_Daily.csv",
+          "member_sha256": "01cfe3d5e54f6ddfcc3dc84fb793f10f6b0218fe59f780969f4dca84e72e823e"
+        },
+        "factors": {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+          "retrieved_at": "2026-11-27T14:32:56.574482+00:00",
+          "archive_sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+          "archive_bytes": 178326,
+          "member": "F-F_Research_Data_Factors_daily.csv",
+          "member_sha256": "3f7910502dd6f188748210e5145d95642de1d8cff56c2cf0fa85985299610ff0"
+        }
+      },
+      "attribution": "Copyright Eugene F. Fama and Kenneth R. French. Raw data not redistributed.",
+      "revision_warning": "Provider reconstructs historical portfolios; this is not a point-in-time vintage archive."
+    },
+    "models": {
+      "ridge": {
+        "observations": 1757,
+        "start": "2019-01-07",
+        "end": "2025-12-31",
+        "total_return": 1.8944006256360555,
+        "annualized_geometric_return": 0.16466130355735725,
+        "annualized_excess_mean": 0.15232644391514955,
+        "annualized_excess_volatility": 0.23567028571147824,
+        "sharpe": 0.6463540511918281,
+        "max_drawdown": 0.3680613955542352,
+        "annualized_one_way_turnover": 37.912072160350846,
+        "total_cost_initial_nav": 0.24464329663234446,
+        "entry_cost": 0.0004997501249375312,
+        "prediction_rmse": 0.016936694312124512,
+        "forecast_cells": 3520
+      },
+      "equal_weight": {
+        "observations": 1757,
+        "start": "2019-01-07",
+        "end": "2025-12-31",
+        "total_return": 1.692472632732673,
+        "annualized_geometric_return": 0.15264350344148941,
+        "annualized_excess_mean": 0.13311430653354434,
+        "annualized_excess_volatility": 0.19387324201328002,
+        "sharpe": 0.6866048411385528,
+        "max_drawdown": 0.3675247708473832,
+        "annualized_one_way_turnover": 0.9132157410077062,
+        "total_cost_initial_nav": 0.005254890180089254,
+        "entry_cost": 0.0004997501249375313,
+        "prediction_rmse": null,
+        "forecast_cells": 0
+      },
+      "inverse_vol": {
+        "observations": 1757,
+        "start": "2019-01-07",
+        "end": "2025-12-31",
+        "total_return": 1.432141507146508,
+        "annualized_geometric_return": 0.13595453343733457,
+        "annualized_excess_mean": 0.11599370342681371,
+        "annualized_excess_volatility": 0.1804026260347145,
+        "sharpe": 0.6429712581040439,
+        "max_drawdown": 0.3489448322280835,
+        "annualized_one_way_turnover": 4.295855529262315,
+        "total_cost_initial_nav": 0.025212550548468743,
+        "entry_cost": 0.0004997501249375312,
+        "prediction_rmse": null,
+        "forecast_cells": 0
+      }
+    },
+    "uncertainty": {
+      "paired_bootstrap": {
+        "method": "paired stationary-bootstrap percentile interval",
+        "expected_block": 20,
+        "draws": 499,
+        "seed": 42,
+        "observations": 1757,
+        "annualized_arithmetic_difference": 0.01921213738160521,
+        "confidence": 0.95,
+        "annualized_interval": [
+          -0.0529792908703383,
+          0.0961392382214195
+        ],
+        "assumption": "Approximate weak stationarity/dependence; historical conditional uncertainty, not future-return bounds."
+      },
+      "newey_west": {
+        "method": "Newey-West Bartlett HAC normal interval",
+        "lags": 20,
+        "observations": 1757,
+        "standard_error_daily": 0.00015997950942531132,
+        "annualized_arithmetic_difference": 0.01921213738160521,
+        "confidence": 0.95,
+        "annualized_interval": [
+          -0.05980348995636985,
+          0.09822776471958028
+        ],
+        "assumption": "Asymptotic normal mean inference under weak dependence; no guarantee under regime shifts."
+      }
+    },
+    "cost_sensitivity": [
+      {
+        "cost_bps": 1.0,
+        "models": {
+          "ridge": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 2.2177630866273166,
+            "annualized_geometric_return": 0.1824876101807063,
+            "annualized_excess_mean": 0.167490624210454,
+            "annualized_excess_volatility": 0.23553464555474377,
+            "sharpe": 0.7111082270549675,
+            "max_drawdown": 0.3663586293646688,
+            "annualized_one_way_turnover": 37.921845119209635,
+            "total_cost_initial_nav": 0.05210857356319995,
+            "entry_cost": 9.999000099989999e-05,
+            "prediction_rmse": 0.016936694312124512,
+            "forecast_cells": 3520
+          },
+          "equal_weight": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.6993471723812505,
+            "annualized_geometric_return": 0.15306514332966004,
+            "annualized_excess_mean": 0.1334801496177345,
+            "annualized_excess_volatility": 0.19387306901853357,
+            "sharpe": 0.6884924775445438,
+            "max_drawdown": 0.3674863080145937,
+            "annualized_one_way_turnover": 0.9132840030817083,
+            "total_cost_initial_nav": 0.0010525728283151893,
+            "entry_cost": 9.99900009999e-05,
+            "prediction_rmse": null,
+            "forecast_cells": 0
+          },
+          "inverse_vol": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.4614765644776626,
+            "annualized_geometric_return": 0.13790957165018022,
+            "annualized_excess_mean": 0.11771251311659665,
+            "annualized_excess_volatility": 0.18039445546105096,
+            "sharpe": 0.6525284428268475,
+            "max_drawdown": 0.3488053486220297,
+            "annualized_one_way_turnover": 4.295984853350677,
+            "total_cost_initial_nav": 0.005076922732428324,
+            "entry_cost": 9.99900009999e-05,
+            "prediction_rmse": null,
+            "forecast_cells": 0
+          }
+        }
+      },
+      {
+        "cost_bps": 5.0,
+        "models": {
+          "ridge": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.8944006256360555,
+            "annualized_geometric_return": 0.16466130355735725,
+            "annualized_excess_mean": 0.15232644391514955,
+            "annualized_excess_volatility": 0.23567028571147824,
+            "sharpe": 0.6463540511918281,
+            "max_drawdown": 0.3680613955542352,
+            "annualized_one_way_turnover": 37.912072160350846,
+            "total_cost_initial_nav": 0.24464329663234446,
+            "entry_cost": 0.0004997501249375312,
+            "prediction_rmse": 0.016936694312124512,
+            "forecast_cells": 3520
+          },
+          "equal_weight": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.692472632732673,
+            "annualized_geometric_return": 0.15264350344148941,
+            "annualized_excess_mean": 0.13311430653354434,
+            "annualized_excess_volatility": 0.19387324201328002,
+            "sharpe": 0.6866048411385528,
+            "max_drawdown": 0.3675247708473832,
+            "annualized_one_way_turnover": 0.9132157410077062,
+            "total_cost_initial_nav": 0.005254890180089254,
+            "entry_cost": 0.0004997501249375313,
+            "prediction_rmse": null,
+            "forecast_cells": 0
+          },
+          "inverse_vol": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.432141507146508,
+            "annualized_geometric_return": 0.13595453343733457,
+            "annualized_excess_mean": 0.11599370342681371,
+            "annualized_excess_volatility": 0.1804026260347145,
+            "sharpe": 0.6429712581040439,
+            "max_drawdown": 0.3489448322280835,
+            "annualized_one_way_turnover": 4.295855529262315,
+            "total_cost_initial_nav": 0.025212550548468743,
+            "entry_cost": 0.0004997501249375312,
+            "prediction_rmse": null,
+            "forecast_cells": 0
+          }
+        }
+      },
+      {
+        "cost_bps": 10.0,
+        "models": {
+          "ridge": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.535513044576061,
+            "annualized_geometric_return": 0.14275641417293802,
+            "annualized_excess_mean": 0.13338212630126434,
+            "annualized_excess_volatility": 0.23587828143641784,
+            "sharpe": 0.5654701462509093,
+            "max_drawdown": 0.37018317105473264,
+            "annualized_one_way_turnover": 37.89994315469642,
+            "total_cost_initial_nav": 0.4528049711579618,
+            "entry_cost": 0.000999000999000999,
+            "prediction_rmse": 0.016936694312124512,
+            "forecast_cells": 3520
+          },
+          "equal_weight": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.6839048424396013,
+            "annualized_geometric_return": 0.15211671775725005,
+            "annualized_excess_mean": 0.13265708001710466,
+            "annualized_excess_volatility": 0.1938736440951554,
+            "sharpe": 0.6842450433953522,
+            "max_drawdown": 0.3675728501865737,
+            "annualized_one_way_turnover": 0.9131305028822574,
+            "total_cost_initial_nav": 0.010489889256533505,
+            "entry_cost": 0.000999000999000999,
+            "prediction_rmse": null,
+            "forecast_cells": 0
+          },
+          "inverse_vol": {
+            "observations": 1757,
+            "start": "2019-01-07",
+            "end": "2025-12-31",
+            "total_return": 1.3959641383022308,
+            "annualized_geometric_return": 0.13351547951248904,
+            "annualized_excess_mean": 0.11384533682018619,
+            "annualized_excess_volatility": 0.1804134531132107,
+            "sharpe": 0.6310246539583024,
+            "max_drawdown": 0.34911914560664825,
+            "annualized_one_way_turnover": 4.295694398073311,
+            "total_cost_initial_nav": 0.049999029694647264,
+            "entry_cost": 0.000999000999000999,
+            "prediction_rmse": null,
+            "forecast_cells": 0
+          }
+        }
+      }
+    ],
+    "month_end_nav": [
+      {
+        "date": "2019-01-31",
+        "equity": {
+          "ridge": 1.0465089274144692,
+          "equal_weight": 1.0643043240413308,
+          "inverse_vol": 1.060982878800242
+        }
+      },
+      {
+        "date": "2019-02-28",
+        "equity": {
+          "ridge": 1.0677856855929684,
+          "equal_weight": 1.0986563329323946,
+          "inverse_vol": 1.0937319451730039
+        }
+      },
+      {
+        "date": "2019-03-29",
+        "equity": {
+          "ridge": 1.065251132132202,
+          "equal_weight": 1.1097742113188915,
+          "inverse_vol": 1.1056487366072816
+        }
+      },
+      {
+        "date": "2019-04-30",
+        "equity": {
+          "ridge": 1.0836796811107698,
+          "equal_weight": 1.1449651849610107,
+          "inverse_vol": 1.138838166544128
+        }
+      },
+      {
+        "date": "2019-05-31",
+        "equity": {
+          "ridge": 1.0408096370369362,
+          "equal_weight": 1.0672815372228426,
+          "inverse_vol": 1.0660546194922307
+        }
+      },
+      {
+        "date": "2019-06-28",
+        "equity": {
+          "ridge": 1.0867591187979224,
+          "equal_weight": 1.1454831833288641,
+          "inverse_vol": 1.1394162652486328
+        }
+      },
+      {
+        "date": "2019-07-31",
+        "equity": {
+          "ridge": 1.1056327296726371,
+          "equal_weight": 1.1525733460836771,
+          "inverse_vol": 1.1472803555249311
+        }
+      },
+      {
+        "date": "2019-08-30",
+        "equity": {
+          "ridge": 1.1051485735053737,
+          "equal_weight": 1.1286116677709852,
+          "inverse_vol": 1.1287288490191132
+        }
+      },
+      {
+        "date": "2019-09-30",
+        "equity": {
+          "ridge": 1.1403071861012504,
+          "equal_weight": 1.1532854268520063,
+          "inverse_vol": 1.1536803621813536
+        }
+      },
+      {
+        "date": "2019-10-31",
+        "equity": {
+          "ridge": 1.149600847735373,
+          "equal_weight": 1.1735869591729324,
+          "inverse_vol": 1.171859909380142
+        }
+      },
+      {
+        "date": "2019-11-29",
+        "equity": {
+          "ridge": 1.1539690373356746,
+          "equal_weight": 1.206314190490078,
+          "inverse_vol": 1.2040926097598437
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "equity": {
+          "ridge": 1.1969897429119634,
+          "equal_weight": 1.2457361103515678,
+          "inverse_vol": 1.2406174236644216
+        }
+      },
+      {
+        "date": "2020-01-31",
+        "equity": {
+          "ridge": 1.1846858991666478,
+          "equal_weight": 1.2383557376110257,
+          "inverse_vol": 1.2322248415820352
+        }
+      },
+      {
+        "date": "2020-02-28",
+        "equity": {
+          "ridge": 1.0849948770216113,
+          "equal_weight": 1.13287886970457,
+          "inverse_vol": 1.1315037167288584
+        }
+      },
+      {
+        "date": "2020-03-31",
+        "equity": {
+          "ridge": 0.9434435619392981,
+          "equal_weight": 0.9597551314817058,
+          "inverse_vol": 0.9746155968377805
+        }
+      },
+      {
+        "date": "2020-04-30",
+        "equity": {
+          "ridge": 1.1797440686381537,
+          "equal_weight": 1.1027526463282247,
+          "inverse_vol": 1.1130622902182024
+        }
+      },
+      {
+        "date": "2020-05-29",
+        "equity": {
+          "ridge": 1.2188139840568495,
+          "equal_weight": 1.1550719208233862,
+          "inverse_vol": 1.1663936526077179
+        }
+      },
+      {
+        "date": "2020-06-30",
+        "equity": {
+          "ridge": 1.2634906990379897,
+          "equal_weight": 1.1748203181948804,
+          "inverse_vol": 1.1860838291970541
+        }
+      },
+      {
+        "date": "2020-07-31",
+        "equity": {
+          "ridge": 1.2966944544806405,
+          "equal_weight": 1.2458774573861846,
+          "inverse_vol": 1.2637059191252151
+        }
+      },
+      {
+        "date": "2020-08-31",
+        "equity": {
+          "ridge": 1.5209250753023946,
+          "equal_weight": 1.342970327365469,
+          "inverse_vol": 1.337208423963329
+        }
+      },
+      {
+        "date": "2020-09-30",
+        "equity": {
+          "ridge": 1.484020147538691,
+          "equal_weight": 1.2868428350433427,
+          "inverse_vol": 1.2930278523817802
+        }
+      },
+      {
+        "date": "2020-10-30",
+        "equity": {
+          "ridge": 1.4497981890895582,
+          "equal_weight": 1.2594927208369953,
+          "inverse_vol": 1.2678558453399118
+        }
+      },
+      {
+        "date": "2020-11-30",
+        "equity": {
+          "ridge": 1.6232258521331344,
+          "equal_weight": 1.4458563394848545,
+          "inverse_vol": 1.437960523096811
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "equity": {
+          "ridge": 1.6872887979175875,
+          "equal_weight": 1.5197478741328645,
+          "inverse_vol": 1.5034503692924404
+        }
+      },
+      {
+        "date": "2021-01-29",
+        "equity": {
+          "ridge": 1.716508933293381,
+          "equal_weight": 1.5310089883700104,
+          "inverse_vol": 1.498209305365155
+        }
+      },
+      {
+        "date": "2021-02-26",
+        "equity": {
+          "ridge": 1.7170159037126267,
+          "equal_weight": 1.57406541303138,
+          "inverse_vol": 1.5248860129911832
+        }
+      },
+      {
+        "date": "2021-03-31",
+        "equity": {
+          "ridge": 1.7816492303046672,
+          "equal_weight": 1.6425121290952276,
+          "inverse_vol": 1.594925679485559
+        }
+      },
+      {
+        "date": "2021-04-30",
+        "equity": {
+          "ridge": 1.8565541545399227,
+          "equal_weight": 1.7090630378093206,
+          "inverse_vol": 1.6597868594383443
+        }
+      },
+      {
+        "date": "2021-05-28",
+        "equity": {
+          "ridge": 1.7826291972968633,
+          "equal_weight": 1.7160580923756652,
+          "inverse_vol": 1.667392873816342
+        }
+      },
+      {
+        "date": "2021-06-30",
+        "equity": {
+          "ridge": 1.8658866328253936,
+          "equal_weight": 1.7503225705444971,
+          "inverse_vol": 1.6907216601757116
+        }
+      },
+      {
+        "date": "2021-07-30",
+        "equity": {
+          "ridge": 1.8782868026864863,
+          "equal_weight": 1.7525477819404316,
+          "inverse_vol": 1.70671538394504
+        }
+      },
+      {
+        "date": "2021-08-31",
+        "equity": {
+          "ridge": 1.9082421633352098,
+          "equal_weight": 1.7848835047493978,
+          "inverse_vol": 1.7387111969032674
+        }
+      },
+      {
+        "date": "2021-09-30",
+        "equity": {
+          "ridge": 1.937984312637514,
+          "equal_weight": 1.7371535433482326,
+          "inverse_vol": 1.6707745642451637
+        }
+      },
+      {
+        "date": "2021-10-29",
+        "equity": {
+          "ridge": 2.087369100067053,
+          "equal_weight": 1.8605702467964595,
+          "inverse_vol": 1.7767144825235734
+        }
+      },
+      {
+        "date": "2021-11-30",
+        "equity": {
+          "ridge": 2.0629998513274814,
+          "equal_weight": 1.8174495952840612,
+          "inverse_vol": 1.7314188269661266
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "equity": {
+          "ridge": 2.056977690013957,
+          "equal_weight": 1.8902850398269269,
+          "inverse_vol": 1.8222854458323674
+        }
+      },
+      {
+        "date": "2022-01-31",
+        "equity": {
+          "ridge": 1.9764787611224939,
+          "equal_weight": 1.8265683768879535,
+          "inverse_vol": 1.764753933885084
+        }
+      },
+      {
+        "date": "2022-02-28",
+        "equity": {
+          "ridge": 2.0401664644030792,
+          "equal_weight": 1.8090639581329835,
+          "inverse_vol": 1.7491626574169377
+        }
+      },
+      {
+        "date": "2022-03-31",
+        "equity": {
+          "ridge": 2.1752620925986164,
+          "equal_weight": 1.8933861256587574,
+          "inverse_vol": 1.814814571768647
+        }
+      },
+      {
+        "date": "2022-04-29",
+        "equity": {
+          "ridge": 2.015631964005634,
+          "equal_weight": 1.752072767527547,
+          "inverse_vol": 1.7059461871724237
+        }
+      },
+      {
+        "date": "2022-05-31",
+        "equity": {
+          "ridge": 2.050261183230329,
+          "equal_weight": 1.7749572650151406,
+          "inverse_vol": 1.7304264450964708
+        }
+      },
+      {
+        "date": "2022-06-30",
+        "equity": {
+          "ridge": 1.7986114323669882,
+          "equal_weight": 1.6289717276345848,
+          "inverse_vol": 1.5935501360603812
+        }
+      },
+      {
+        "date": "2022-07-29",
+        "equity": {
+          "ridge": 2.016173040886833,
+          "equal_weight": 1.7815556733074418,
+          "inverse_vol": 1.7130543608062
+        }
+      },
+      {
+        "date": "2022-08-31",
+        "equity": {
+          "ridge": 1.988655204237685,
+          "equal_weight": 1.7353463928331552,
+          "inverse_vol": 1.6695176898294888
+        }
+      },
+      {
+        "date": "2022-09-30",
+        "equity": {
+          "ridge": 1.8463734335779138,
+          "equal_weight": 1.5790835195099693,
+          "inverse_vol": 1.518832133732343
+        }
+      },
+      {
+        "date": "2022-10-31",
+        "equity": {
+          "ridge": 2.0172576500331507,
+          "equal_weight": 1.7089267111101272,
+          "inverse_vol": 1.6456363789864743
+        }
+      },
+      {
+        "date": "2022-11-30",
+        "equity": {
+          "ridge": 2.0420529868793684,
+          "equal_weight": 1.7722745724180213,
+          "inverse_vol": 1.7170984567432632
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "equity": {
+          "ridge": 1.8036669127452298,
+          "equal_weight": 1.6480549735231174,
+          "inverse_vol": 1.6276861962657116
+        }
+      },
+      {
+        "date": "2023-01-31",
+        "equity": {
+          "ridge": 1.9902612616998392,
+          "equal_weight": 1.7695507838451905,
+          "inverse_vol": 1.7149092799160053
+        }
+      },
+      {
+        "date": "2023-02-28",
+        "equity": {
+          "ridge": 2.0009081918207907,
+          "equal_weight": 1.7276044978180782,
+          "inverse_vol": 1.6607682729681026
+        }
+      },
+      {
+        "date": "2023-03-31",
+        "equity": {
+          "ridge": 2.0403810057540532,
+          "equal_weight": 1.75908858363398,
+          "inverse_vol": 1.691428594128995
+        }
+      },
+      {
+        "date": "2023-04-28",
+        "equity": {
+          "ridge": 2.1064501717884148,
+          "equal_weight": 1.7594626232226829,
+          "inverse_vol": 1.7087040978321482
+        }
+      },
+      {
+        "date": "2023-05-31",
+        "equity": {
+          "ridge": 1.9724554051414482,
+          "equal_weight": 1.7224563220096414,
+          "inverse_vol": 1.657831913407497
+        }
+      },
+      {
+        "date": "2023-06-30",
+        "equity": {
+          "ridge": 2.1466719280689635,
+          "equal_weight": 1.8555886716880814,
+          "inverse_vol": 1.7644978553034583
+        }
+      },
+      {
+        "date": "2023-07-31",
+        "equity": {
+          "ridge": 2.217627509528095,
+          "equal_weight": 1.9156449804730804,
+          "inverse_vol": 1.8150924824071706
+        }
+      },
+      {
+        "date": "2023-08-31",
+        "equity": {
+          "ridge": 2.2002824388830216,
+          "equal_weight": 1.8791603139274238,
+          "inverse_vol": 1.7784863928026085
+        }
+      },
+      {
+        "date": "2023-09-29",
+        "equity": {
+          "ridge": 2.0534864689881998,
+          "equal_weight": 1.8064061192966543,
+          "inverse_vol": 1.705284420148984
+        }
+      },
+      {
+        "date": "2023-10-31",
+        "equity": {
+          "ridge": 1.9913935622764487,
+          "equal_weight": 1.7374094960889968,
+          "inverse_vol": 1.6467131841655085
+        }
+      },
+      {
+        "date": "2023-11-30",
+        "equity": {
+          "ridge": 2.1621664122685256,
+          "equal_weight": 1.868248372483414,
+          "inverse_vol": 1.7660062232107774
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "equity": {
+          "ridge": 2.2663584824146024,
+          "equal_weight": 1.951863455718183,
+          "inverse_vol": 1.8449780595953431
+        }
+      },
+      {
+        "date": "2024-01-31",
+        "equity": {
+          "ridge": 2.1789327091965665,
+          "equal_weight": 1.9288479285765552,
+          "inverse_vol": 1.8431185146198243
+        }
+      },
+      {
+        "date": "2024-02-29",
+        "equity": {
+          "ridge": 2.2814046587575048,
+          "equal_weight": 2.009607284982486,
+          "inverse_vol": 1.9196217696286084
+        }
+      },
+      {
+        "date": "2024-03-28",
+        "equity": {
+          "ridge": 2.2811667520522785,
+          "equal_weight": 2.0776721612451468,
+          "inverse_vol": 1.9915595890423452
+        }
+      },
+      {
+        "date": "2024-04-30",
+        "equity": {
+          "ridge": 2.1583533945504683,
+          "equal_weight": 2.0139347582405915,
+          "inverse_vol": 1.9231563622839551
+        }
+      },
+      {
+        "date": "2024-05-31",
+        "equity": {
+          "ridge": 2.2383210011924106,
+          "equal_weight": 2.077549780992241,
+          "inverse_vol": 1.9825177126192577
+        }
+      },
+      {
+        "date": "2024-06-28",
+        "equity": {
+          "ridge": 2.3474083445544367,
+          "equal_weight": 2.096754953562674,
+          "inverse_vol": 1.9949937772980357
+        }
+      },
+      {
+        "date": "2024-07-31",
+        "equity": {
+          "ridge": 2.451427444063284,
+          "equal_weight": 2.1801290287018795,
+          "inverse_vol": 2.0698840676366532
+        }
+      },
+      {
+        "date": "2024-08-30",
+        "equity": {
+          "ridge": 2.4068095710099677,
+          "equal_weight": 2.214699323813413,
+          "inverse_vol": 2.11672240701527
+        }
+      },
+      {
+        "date": "2024-09-30",
+        "equity": {
+          "ridge": 2.4792026531925697,
+          "equal_weight": 2.2829666443009984,
+          "inverse_vol": 2.1659573503312832
+        }
+      },
+      {
+        "date": "2024-10-31",
+        "equity": {
+          "ridge": 2.48631025439912,
+          "equal_weight": 2.261681787574696,
+          "inverse_vol": 2.146869690443719
+        }
+      },
+      {
+        "date": "2024-11-29",
+        "equity": {
+          "ridge": 2.642891002844493,
+          "equal_weight": 2.4489905389653726,
+          "inverse_vol": 2.2803988390411094
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "equity": {
+          "ridge": 2.6075436068073303,
+          "equal_weight": 2.3519491813779023,
+          "inverse_vol": 2.162525375922435
+        }
+      },
+      {
+        "date": "2025-01-31",
+        "equity": {
+          "ridge": 2.6345840783039556,
+          "equal_weight": 2.4246482375353335,
+          "inverse_vol": 2.2338676583470676
+        }
+      },
+      {
+        "date": "2025-02-28",
+        "equity": {
+          "ridge": 2.405317048305872,
+          "equal_weight": 2.397204836520684,
+          "inverse_vol": 2.243058022772224
+        }
+      },
+      {
+        "date": "2025-03-31",
+        "equity": {
+          "ridge": 2.256657443654142,
+          "equal_weight": 2.3121157659527842,
+          "inverse_vol": 2.1737154523205713
+        }
+      },
+      {
+        "date": "2025-04-30",
+        "equity": {
+          "ridge": 2.3956385736667105,
+          "equal_weight": 2.274235517227924,
+          "inverse_vol": 2.1198259407121194
+        }
+      },
+      {
+        "date": "2025-05-30",
+        "equity": {
+          "ridge": 2.688378438019641,
+          "equal_weight": 2.3924040250406344,
+          "inverse_vol": 2.2018179694894724
+        }
+      },
+      {
+        "date": "2025-06-30",
+        "equity": {
+          "ridge": 2.758768621037629,
+          "equal_weight": 2.4517728354556496,
+          "inverse_vol": 2.2588481838875696
+        }
+      },
+      {
+        "date": "2025-07-31",
+        "equity": {
+          "ridge": 2.7252944086409077,
+          "equal_weight": 2.472387356608904,
+          "inverse_vol": 2.2838119252931364
+        }
+      },
+      {
+        "date": "2025-08-29",
+        "equity": {
+          "ridge": 2.814173667387016,
+          "equal_weight": 2.547219421156108,
+          "inverse_vol": 2.3428833787925174
+        }
+      },
+      {
+        "date": "2025-09-30",
+        "equity": {
+          "ridge": 2.9638696772485846,
+          "equal_weight": 2.6325518521214777,
+          "inverse_vol": 2.3873299593652053
+        }
+      },
+      {
+        "date": "2025-10-31",
+        "equity": {
+          "ridge": 2.9509808622226936,
+          "equal_weight": 2.644991746031696,
+          "inverse_vol": 2.379081123268859
+        }
+      },
+      {
+        "date": "2025-11-28",
+        "equity": {
+          "ridge": 2.9161743637298527,
+          "equal_weight": 2.685927687269673,
+          "inverse_vol": 2.4393029977776584
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "equity": {
+          "ridge": 2.8944006256360555,
+          "equal_weight": 2.692472632732673,
+          "inverse_vol": 2.432141507146508
+        }
+      }
+    ],
+    "limitations": [
+      "Historical locked test slice, not a genuinely prospective trial.",
+      "Previously realized test labels can enter later monthly refits; future labels cannot.",
+      "Daily research portfolios and composite cost assumptions do not establish investability or live profitability.",
+      "Current-vintage provider data can be revised; there is no point-in-time source archive.",
+      "Bootstrap/HAC intervals are historical conditional diagnostics; structural change can invalidate their assumptions.",
+      "The local repeat ledger is editable/resettable and is not a cryptographic test-access control.",
+      "Terminal holdings remain marked at the last close without an exit/liquidation charge."
+    ]
+  }
+}
