@@ -1,0 +1,32 @@
+{
+  "repo": "walk-forward-lab",
+  "title": "Walk-Forward Lab",
+  "summary": "Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty.",
+  "image": "docs/assets/evaluation.png",
+  "image_kind": "Generated historical evaluation figure",
+  "architecture": "docs/ARCHITECTURE.md",
+  "portfolio": "docs/PORTFOLIO.md",
+  "ownership": "Original implementation",
+  "evidence": "Official-source historical study with an uncertain, cost-sensitive model advantage.",
+  "limitation": "Research baskets are not directly investable; the published study does not establish a reliable edge.",
+  "output": "site",
+  "deployment_doc": "docs/DEPLOYMENT.md",
+  "decisions_doc": "docs/DECISIONS.md",
+  "decisions": [
+    [
+      "Training-only scaling and delayed decisions",
+      "Keep future features and incomplete labels out of allocation decisions.",
+      "Historical data is current-vintage, not point-in-time constituent data."
+    ],
+    [
+      "Sealed development selection and local ledger",
+      "Connect protocol, implementation and dataset identities and disclose overlapping test attempts.",
+      "Editable hashes/ledger are audit aids, not tamper-proof access control."
+    ],
+    [
+      "Drift-aware fee accounting and paired intervals",
+      "Measure the cost and uncertainty of the same frozen allocations.",
+      "A positive historical return difference does not establish a live trading edge."
+    ]
+  ]
+}

@@ -1,7 +1,7 @@
 # Walk-Forward Lab
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md)
 <!-- project-navigation:end -->
 
 A small research system for testing an industry allocation model without silently tuning on the final evaluation period. It emphasizes causal features, reproducible selection, trading-cost accounting, and uncertainty rather than a dashboard.
